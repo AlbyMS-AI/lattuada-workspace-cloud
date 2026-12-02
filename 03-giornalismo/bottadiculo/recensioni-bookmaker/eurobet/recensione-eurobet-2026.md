@@ -1,6 +1,6 @@
 # Recensione Eurobet 2026 | Aggiornata il 02/12/2026
 
-**RECENSIONE EUROBET 2026: BONUS, APP E PRELIEVI**
+**RECENSIONE EUROBET 2026: BONUS, SCOMMESSE E PRELIEVI**
 Recensione di Alberto Lattuada · prova del 02/12/2026
 
 ---
@@ -11,10 +11,10 @@ Recensione di Alberto Lattuada · prova del 02/12/2026
 
 | Campo | Dettaglio |
 |---|---|
-| Il verdetto | 4 su 5. Eurobet è uno dei siti di scommesse in cui ci si orienta meglio, con un prodotto sportivo che continua a rinnovarsi e prelievi rapidi; le vetrine di casinò e slot sono più affollate |
+| Il verdetto | 4 su 5. Eurobet dà il meglio nelle scommesse: sito chiaro, Combo Builder tra le funzioni nuove, prelievi rapidi. Le vetrine di casinò e slot sono più affollate |
 | Cosa abbiamo provato | Sito, scommesse sportive con il Combo Builder, sezioni casinò, slot e virtuali, un prelievo con PayPal, l'assistenza in chat e la sezione dei limiti. Prova del 02/12/2026 |
-| Prelievo con PayPal | Nella nostra prova accreditato nel giro di qualche ora; la guida ufficiale indica "entro 1 giorno lavorativo" |
-| Assistenza | Chat con risposta veloce e operatori gentili, attiva dalle 9 alle 21 |
+| Prelievo con PayPal | Nella nostra prova accreditato nel giro di qualche ora; la guida ufficiale indica «entro 1 giorno lavorativo» |
+| Assistenza | Chat veloce e cortese, attiva dalle 9 alle 21 |
 | App | App Scommesse su App Store a 4,6 su 31.590 valutazioni (02/12/2026) |
 | Licenza | ADM, concessione GAD n. 16012, Eurobet Italia S.r.l. (gruppo Entain) |
 | Bonus di benvenuto | WelCOMBOnus, tre bonus con la stessa prima ricarica: Sport fino a 100€, 2.000€ in Fun Bonus Slot, Casinò fino a 5.000€. Condizioni nella sezione Promozioni |
@@ -39,41 +39,39 @@ Recensione di Alberto Lattuada · prova del 02/12/2026
 
 - Chi gioca soprattutto al casinò trova vetrine molto piene, con tanti giochi e tanto testo nella stessa pagina
 - I 2.000€ di Fun Bonus Slot si convertono al massimo in 400€ di bonus reale, e ogni bonus da 250€ va giocato 60 volte entro 2 giorni
-- L'assistenza passa da chat ed email, dalle 9 alle 21
+- L'assistenza è in chat dalle 9 alle 21, oltre all'email
 
 ---
 
-## PREFAZIONE
+## PREFAZIONE ALLA RECENSIONE EUROBET
 
-Eurobet è uno dei marchi storici delle scommesse in Italia. Secondo la pagina Chi siamo dell'operatore è nata nel 1995, è passata a Coral nel 1998 e dal 2018 fa parte del gruppo che oggi si chiama Entain, allora GVC. La società italiana, Eurobet Italia S.r.l., ha sede a Roma e pubblica sull'App Store italiano anche le app di bwin e Gioco Digitale, altri due marchi del gruppo.
+In questa recensione Eurobet proviamo il conto di un marchio storico delle scommesse in Italia. Secondo la pagina Chi siamo dell'operatore è nata nel 1995, è passata a Coral nel 1998 e dal 2018 fa parte del gruppo che oggi si chiama Entain, allora GVC. La società italiana, Eurobet Italia S.r.l., ha sede a Roma e pubblica sull'App Store italiano anche le app di bwin e Gioco Digitale, altri due marchi del gruppo.
 
-Il conto online raccoglie scommesse sportive e live, virtual, ippica, casinò e casinò live, slot, poker, bingo, giochi di carte e lotterie. Accanto al sito c'è la rete fisica: oltre 900 punti vendita in franchising, secondo l'operatore, dove si ricarica il conto e, con Admiral Pay, si deposita e si preleva in contanti.
+Il conto online raccoglie scommesse sportive e live, virtuali, ippica, casinò e casinò live, slot, poker, bingo, giochi di carte e lotterie. Accanto al sito c'è la rete fisica: oltre 900 punti vendita in franchising, secondo l'operatore, dove si ricarica il conto e, con Admiral Pay, si deposita e si preleva in contanti.
 
 ---
 
-## LA PROVA
-
-Recensione di Alberto Lattuada, prova del 02/12/2026.
+## LA PROVA DEL CONTO EUROBET
 
 Il conto Eurobet era già aperto: registrazione, verifica del documento e bonus di benvenuto non li abbiamo rifatti, e li descriviamo più sotto a partire dai T&C ufficiali. La prova riguarda l'uso quotidiano: sito, scommesse, casinò, un prelievo, l'assistenza e i limiti di gioco.
 
-**Sito.** È uno dei siti di scommesse in cui ci si orienta meglio, e non da oggi: quello che si cerca si trova in pochi passaggi. Lo usiamo più dell'app, e il giudizio che segue riguarda il sito.
+**Sito.** È uno dei siti di scommesse in cui ci si orienta meglio, e non da oggi: quello che si cerca si trova in pochi passaggi. Il giudizio che segue riguarda il sito.
 
-**Scommesse.** La funzione che ci è piaciuta di più è il Combo Builder, una delle più recenti del palinsesto, con cui si compone la giocata combinando più esiti. È il segno di un prodotto sportivo che continua a rinnovarsi, accanto a proposte come ReadyBet e alle promozioni sulle multiple.
+**Scommesse.** La funzione che ci è piaciuta di più è il Combo Builder, una delle più recenti del palinsesto, con cui si compone la giocata combinando più esiti. Si aggiunge a ReadyBet e alle promozioni sulle multiple.
 
 **Casinò, slot e virtuali.** Le sezioni funzionano, ma colpiscono meno: le vetrine mettono insieme molti giochi, banner e testo, e trovare il gioco giusto chiede più tempo che nelle scommesse. Tra i prodotti secondari ci sono piaciuti di più i virtuali.
 
 **Prelievo.** Abbiamo prelevato con PayPal e l'importo è arrivato nel giro di qualche ora. La guida ufficiale indica per PayPal un accredito entro 1 giorno lavorativo: nella nostra prova è stato più rapido.
 
-**Assistenza.** Abbiamo scritto in chat: risposta veloce, operatori gentili. È un'assistenza classica, che risolve l'indispensabile; un caso complicato, come un conto sospeso, non l'abbiamo messo alla prova.
+**Assistenza.** Abbiamo scritto in chat: operatori rapidi e gentili. È un'assistenza classica, che risolve l'indispensabile; un caso complicato, come un conto sospeso, non l'abbiamo messo alla prova.
 
 **Limiti di gioco.** Limiti di deposito e autoesclusione si trovano senza fatica dal conto.
 
 ### Lo sguardo di chi lavora nel settore
 
-Chi lavora al banco conosce un dettaglio che nella pagina del bonus passa in secondo piano. La Ricarica Eurobet nei punti vendita fa da ponte tra il banco e il conto online, ma per il bonus di benvenuto non vale come una carta: con la ricarica in negozio il bonus Sport arriva solo dopo la verifica del documento. E i metodi più usati da chi parte dal contante, come Paysafecard e Admiral Pay, non danno diritto al bonus Sport. A chi apre il conto partendo da una sala conviene validare subito il documento e scegliere con attenzione il metodo della prima ricarica: è la differenza tra ricevere il bonus e perderlo.
+La Ricarica Eurobet nei punti vendita fa da ponte tra il banco e il conto online, ma per il bonus di benvenuto non vale come una carta: con la ricarica in negozio il bonus Sport arriva solo dopo la verifica del documento. E i metodi più usati da chi parte dal contante, come Paysafecard e Admiral Pay, non danno diritto al bonus Sport. Se apri il conto partendo da una sala, conviene saperlo prima della prima ricarica: documento validato subito e metodo scelto con calma.
 
-Nella nostra esperienza di lavoro nel settore, Eurobet è apprezzata da chi gioca anche per la durata del conto e per i bonus riservati del Priority Club, il suo programma fedeltà. È un operatore che tutela il conto di chi gioca in modo regolare ed è rigoroso con chi abusa dei bonus, come prevedono i T&C, che per il gioco abusivo stabiliscono l'annullamento del bonus.
+Nella nostra esperienza di lavoro nel settore, Eurobet è apprezzata da chi gioca anche per la durata del conto e per i bonus riservati del Priority Club, il suo programma fedeltà. Con chi abusa dei bonus è rigorosa: i T&C prevedono l'annullamento del bonus per il gioco abusivo.
 
 ---
 
@@ -81,14 +79,14 @@ Nella nostra esperienza di lavoro nel settore, Eurobet è apprezzata da chi gioc
 
 | Categoria | Voto | Nota sintetica |
 |---|---|---|
-| Scommesse sportive | 9/10 | Sito in cui ci si orienta in pochi passaggi, Combo Builder tra le novità più recenti, ReadyBet e promozioni sulle multiple |
+| Scommesse sportive | 9/10 | Combo Builder tra le novità più recenti, ReadyBet e promozioni sulle multiple |
 | Casinò e slot | 7,5/10 | Offerta ampia, vetrine affollate di giochi e testo |
-| Altri giochi | 8/10 | Virtual, ippica, poker, bingo, giochi di carte e lotterie; i virtuali i più riusciti nella prova |
+| Altri giochi | 8/10 | Virtuali, ippica, poker, bingo, giochi di carte e lotterie; i virtuali i più riusciti nella prova |
 | Bonus e promozioni | 8/10 | Tre bonus con una sola ricarica, più Ruota dei Bonus e Priority Club; Fun Bonus Slot a 60 volte in 2 giorni, conversione fino a 400€ |
-| App e mobile | 8,5/10 | App Scommesse a 4,6 su 31.590 valutazioni; cinque app di gioco separate |
-| Metodi di pagamento | 9/10 | Ricariche e prelievi senza spese, contante in punto vendita con Admiral Pay; prelievo PayPal in poche ore nella prova |
+| App e mobile | 8,5/10 | Voto sui rating dello store: app Scommesse a 4,6 su 31.590 valutazioni; cinque app di gioco separate |
+| Metodi di pagamento | 9/10 | Ricariche e prelievi senza spese, salvo il bollettino postale; contante in punto vendita con Admiral Pay; prelievo PayPal in poche ore nella prova |
 | Assistenza clienti | 8/10 | Chat veloce e cortese, dalle 9 alle 21, più email |
-| Sicurezza e compliance | 9/10 | Concessione ADM GAD 16012, limiti di gioco obbligatori per attivare il conto, autoesclusione anche su tutti i concessionari |
+| Sicurezza e compliance | 9/10 | Concessione ADM GAD 16012; limiti di gioco e autoesclusione, previsti per tutti i concessionari, facili da trovare nel conto |
 
 **Valutazione media complessiva: 8,4/10**
 
@@ -98,9 +96,9 @@ Nella nostra esperienza di lavoro nel settore, Eurobet è apprezzata da chi gioc
 
 ### Punti di forza di Eurobet (Pro)
 
-Al centro c'è il prodotto sportivo. Il sito si percorre in pochi passaggi e le scommesse continuano a ricevere funzioni nuove, come il Combo Builder.
+Al centro c'è il prodotto sportivo, con funzioni nuove come il Combo Builder.
 
-Poi i pagamenti: ricariche e prelievi senza spese, molti metodi, e una rete di punti vendita in cui si ricarica da 5€ e, con Admiral Pay, si preleva in contanti. Nella nostra prova il prelievo con PayPal è arrivato in qualche ora, prima del giorno lavorativo indicato dalla guida.
+Poi i pagamenti: ricariche e prelievi senza spese, salvo il bollettino postale, molti metodi, e una rete di punti vendita in cui si ricarica da 5€ e, con Admiral Pay, si preleva in contanti. Nella nostra prova il prelievo con PayPal è arrivato in qualche ora, prima del giorno lavorativo indicato dalla guida.
 
 ### Dove Eurobet può migliorare (Contro)
 
@@ -112,19 +110,19 @@ I bonus vanno letti per intero: i 2.000€ di Fun Bonus Slot si convertono al ma
 
 ## SCOMMESSE SPORTIVE EUROBET
 
-È il prodotto su cui abbiamo concentrato la prova. Il palinsesto copre il calcio, dalla Serie A alle coppe europee, e gli altri sport principali, con scommesse live, virtual e ippica.
+È il prodotto su cui abbiamo concentrato la prova. Il palinsesto copre il calcio, dalla Serie A alle coppe europee, e gli altri sport principali, con scommesse live, virtuali e ippica.
 
 **Combo Builder.** È una delle funzioni arrivate più di recente sul sito, e la novità che ci ha convinto di più: permette di comporre la giocata combinando più esiti. Accanto ci sono ReadyBet e le promozioni dedicate alle multiple.
 
-**Virtual.** Tra i prodotti diversi dallo sport reale, nella nostra prova è la sezione più riuscita.
+**Virtuali.** Tra i prodotti diversi dallo sport reale, è la sezione più riuscita.
 
 ---
 
-## CASINÒ, SLOT E ALTRI GIOCHI
+## CASINÒ E SLOT EUROBET
 
-**Casinò e slot**: slot, roulette, giochi da tavolo e casinò live, con un'app dedicata. L'offerta è ampia; nella nostra prova le vetrine sono risultate affollate, con molti giochi e molto testo nella stessa pagina.
+**Casinò e slot.** Slot, roulette, giochi da tavolo e casinò live, con un'app dedicata. L'offerta è ampia, ma le vetrine mettono molti giochi e molto testo nella stessa pagina.
 
-**Poker, bingo, giochi di carte e lotterie**, ciascuno con la sua sezione; poker e bingo hanno anche un'app dedicata, così come i giochi Classici.
+**Poker, bingo, giochi di carte e lotterie.** Ciascuno ha la sua sezione; poker e bingo hanno anche un'app dedicata, così come i giochi Classici.
 
 ---
 
@@ -137,9 +135,9 @@ Il WelCOMBOnus vale per chi apre il conto a partire dalle 11:00 dell'08/06/2026,
 | Campo | Dettaglio |
 |---|---|
 | Importo | 50% della prima ricarica, fino a 100€ in Real Bonus |
-| Come si gioca | Entro 7 giorni dall'accredito, su multiple da almeno 5 eventi con quota minima 1,50 per evento; non vale su singole, sistemi, virtual, e le giocate non hanno il Cashout. L'ottavo giorno il bonus residuo scade |
+| Come si gioca | Entro 7 giorni dall'accredito, su multiple da almeno 5 eventi con quota minima 1,50 per evento; non vale su singole, sistemi, virtuali, e le giocate non hanno il Cashout. L'ottavo giorno il bonus residuo scade |
 | Metodi esclusi | Skrill, Paysafecard, Neteller, OnShop e Admiral Pay; con la Ricarica Eurobet in punto vendita il bonus arriva dopo la verifica del documento |
-| Limite di legge | Il bonus usato su una singola scommessa a quota fissa non supera i 100€, come prevede il d.lgs. 41/2024 |
+| Limite di legge | Il bonus usato su una singola scommessa a quota fissa non supera i 100€, come indicano i T&C con il richiamo al d.lgs. 41/2024 sul riordino dei giochi |
 
 ### Fun Bonus Slot, 2.000€
 
@@ -163,7 +161,7 @@ Esempio calcolato sui T&C: con una prima ricarica di 100€ arrivano 50€ di bo
 
 Oltre al benvenuto, la Ruota dei Bonus assegna in alcuni giorni premi casuali su dieci spicchi legati a prodotti come slot, bingo e casinò; il Priority Club è il programma fedeltà, con promozioni riservate ai clienti per livello.
 
-**Nota importante**: Il bonus non si preleva: si possono prelevare solo le vincite ottenute con il bonus, e il Fun Bonus va prima convertito in bonus reale. Il saldo si consuma in quest'ordine: prima il bonus, poi il saldo non prelevabile, infine quello prelevabile. Le pratiche di gioco abusive, come le scommesse a rischio minimo o il passaggio a giochi a contribuzione alta dopo una vincita solo per completare il requisito, comportano l'annullamento del bonus. Condizioni verificate il 02/12/2026 sulle pagine ufficiali di eurobet.it e soggette a cambiamento: verificare sempre i T&C aggiornati prima dell'attivazione.
+**Nota importante**: il bonus non si preleva: si possono prelevare solo le vincite ottenute con il bonus, e il Fun Bonus va prima convertito in bonus reale. Il saldo si consuma in quest'ordine: prima il bonus, poi il saldo non prelevabile, infine quello prelevabile. Le pratiche di gioco abusive, come le scommesse a rischio minimo o il passaggio a giochi a contribuzione alta dopo una vincita solo per completare il requisito, comportano l'annullamento del bonus. Condizioni verificate il 02/12/2026 sulle pagine ufficiali di eurobet.it e soggette a cambiamento: verificare sempre i T&C aggiornati prima dell'attivazione.
 
 ---
 
@@ -186,7 +184,7 @@ Oltre al benvenuto, la Ruota dei Bonus assegna in alcuni giorni premi casuali su
 | Paysafecard | Fino a 1.000€ per operazione, massimo 10 PIN | Immediato |
 | Rapid Transfer | Da 10€ a 5.000€ | Immediato |
 | Admiral Pay | Con l'app APAY, anche in contanti nei punti della rete | Immediato |
-| Bollettino postale | 5€ | 3-7 giorni lavorativi, con spese postali |
+| Bollettino postale | 5€ | Da 3 a 7 giorni lavorativi, con spese postali |
 
 Disponibili anche Apple Pay e postagiro. Fonte: guida ufficiale ai depositi, 02/12/2026.
 
@@ -197,9 +195,9 @@ Disponibili anche Apple Pay e postagiro. Fonte: guida ufficiale ai depositi, 02/
 | PayPal | Da 5€ a 6.000€ | Entro 1 giorno lavorativo |
 | Skrill, Neteller | Da 5€ a 5.000€ | Entro 1 giorno lavorativo |
 | Instant SEPA | Da 5€ a 5.000€ | Pochi minuti se la banca aderisce ai bonifici istantanei |
-| Carte e Postepay | Da 5€ a 6.000€ | 2-10 giorni |
+| Carte e Postepay | Da 5€ a 6.000€ | Da 2 a 10 giorni |
 | Admiral Pay | Con l'app APAY | Immediato sul portafoglio APAY |
-| Bonifico domiciliato | Da 25€ a 6.000€ | In ufficio postale entro 3-5 giorni lavorativi |
+| Bonifico domiciliato | Da 25€ a 6.000€ | In ufficio postale da 3 a 5 giorni lavorativi |
 | Assegno | Da 25€ a 6.000€ | In ufficio postale entro 10 giorni lavorativi |
 
 Prelievi senza spese. Con PayPal si preleva dopo almeno un deposito con lo stesso conto PayPal, intestato al titolare del conto di gioco. Fonte: guida ufficiale ai prelievi, 02/12/2026.
@@ -210,7 +208,7 @@ Prelievi senza spese. Con PayPal si preleva dopo almeno un deposito con lo stess
 
 **Licenza ADM**: concessione GAD n. 16012, in capo a Eurobet Italia S.r.l. Unipersonale, gruppo Entain. La concessione attesta l'autorizzazione al gioco a distanza in Italia; non è una garanzia sull'esperienza di gioco o sui risultati.
 
-**Limiti**: i limiti di gioco si impostano già in registrazione, e senza di essi il conto non si attiva. Nella nostra prova limiti di deposito e autoesclusione si trovano senza fatica dal conto.
+**Limiti**: i limiti di gioco si impostano già in registrazione, e senza di essi il conto non si attiva. Nella prova li abbiamo trovati subito, insieme all'autoesclusione.
 
 **Autoesclusione**: ha effetto immediato. Se si sceglie l'autoesclusione da tutte le piattaforme, Eurobet la comunica al Registro unico degli autoesclusi di ADM, e per tutta la durata non si gioca e non si ricarica su nessun conto; il saldo prelevabile resta disponibile.
 
@@ -218,7 +216,7 @@ Prelievi senza spese. Con PayPal si preleva dopo almeno un deposito con lo stess
 
 ## ASSISTENZA CLIENTI EUROBET
 
-Nella nostra prova abbiamo usato la chat, attiva dopo il login dalle 9 alle 21: risposta veloce, operatori gentili, una risposta che risolve l'indispensabile. Per iscritto c'è l'email, con indirizzi separati per assistenza e reclami.
+Nella nostra prova abbiamo usato la chat, attiva dopo il login dalle 9 alle 21: veloce e cortese, adatta alle richieste semplici. Per iscritto c'è l'email, con indirizzi separati per assistenza e reclami.
 
 ---
 
@@ -250,11 +248,11 @@ Rilevazione del 02/12/2026 sull'App Store italiano. Sono indicatori di reputazio
 
 ## IL NOSTRO GIUDIZIO
 
-Eurobet dà il meglio nelle scommesse sportive: un sito in cui ci si orienta in pochi passaggi e un prodotto che continua a ricevere funzioni nuove, come il Combo Builder. Nella nostra prova hanno funzionato anche le parti che contano tutti i giorni: prelievo con PayPal in qualche ora, chat veloce, limiti di gioco facili da trovare.
+Eurobet dà il meglio nelle scommesse sportive: un sito in cui ci si orienta in pochi passaggi e un prodotto che riceve funzioni nuove, come il Combo Builder. Hanno funzionato anche le parti che contano tutti i giorni, a partire dal prelievo con PayPal arrivato in qualche ora e da una chat che risponde in fretta.
 
 Il margine di miglioramento sta nelle vetrine di casinò e slot, affollate rispetto alla pulizia delle scommesse, e in un pacchetto di benvenuto ampio, da leggere però per intero.
 
-Come si arriva al voto: la media delle otto categorie è 8,4/10, pari a 4,2 su 5. Il voto finale è una sintesi editoriale: arrotondato al mezzo punto dà 4 su 5.
+Come si arriva al voto: la media delle otto categorie è 8,4/10, pari a 4,2 su 5, che arrotondato al mezzo punto dà 4 su 5.
 
 ## VOTO FINALE: 4 SU 5
 
@@ -270,7 +268,7 @@ Recensione di Alberto Lattuada, aggiornata il 02/12/2026. Sito, scommesse con il
 
 ### Eurobet è sicuro?
 
-Opera con la concessione ADM GAD n. 16012 per il gioco a distanza, in capo a Eurobet Italia S.r.l., gruppo Entain. La concessione attesta che l'operatore è autorizzato in Italia; per valutare l'esperienza di gioco vanno lette anche le sezioni su pagamenti, assistenza e recensioni degli utenti.
+Eurobet opera con la concessione ADM GAD n. 16012 per il gioco a distanza, in capo a Eurobet Italia S.r.l., gruppo Entain, e nella nostra prova il prelievo con PayPal è arrivato in qualche ora, contro «entro 1 giorno lavorativo» della guida ufficiale. La concessione attesta che l'operatore è autorizzato in Italia; per valutare l'esperienza di gioco vanno lette anche le sezioni su pagamenti, assistenza e recensioni degli utenti.
 
 ### Quanto tempo ci vuole per prelevare da Eurobet?
 
@@ -278,7 +276,7 @@ Con PayPal, Skrill e Neteller la guida ufficiale indica entro 1 giorno lavorativ
 
 ### Qual è il bonus di benvenuto di Eurobet?
 
-Il WelCOMBOnus: con una prima ricarica di almeno 20€ entro 7 giorni arrivano il bonus Sport (50% fino a 100€), 2.000€ in Fun Bonus Slot e il bonus Casinò (100% fino a 5.000€), ciascuno con le sue condizioni.
+Il bonus di benvenuto Eurobet è il WelCOMBOnus: con una prima ricarica di almeno 20€ entro 7 giorni arrivano il bonus Sport (50% fino a 100€), 2.000€ in Fun Bonus Slot e il bonus Casinò (100% fino a 5.000€), ciascuno con le sue condizioni.
 
 ### Si possono ricevere più bonus di benvenuto?
 
@@ -298,11 +296,11 @@ Sì, con la Ricarica Eurobet nei punti vendita, da 5€, oppure con Admiral Pay,
 
 ### Cos'è il Combo Builder di Eurobet?
 
-Una delle funzioni più recenti delle scommesse Eurobet, con cui si compone la giocata combinando più esiti. Nella nostra prova è la novità del palinsesto che ci ha convinto di più.
+Una delle funzioni più recenti delle scommesse Eurobet, con cui si compone la giocata combinando più esiti. È la novità del palinsesto che ci ha convinto di più.
 
 ---
 
-## LE MIGLIORI ALTERNATIVE
+## ALTERNATIVE A EUROBET
 
 **Sisal**: per chi vuole scommesse e lotterie nello stesso conto, con il SuperEnalotto in primo piano.
 
@@ -320,4 +318,6 @@ Versione del 02/12/2026, metodo prova sul campo sul modello MyLotteries. Fonti e
 
 - **Fonti**: eurobet.it raggiungibile il 02/12/2026 (home dietro Cloudflare, pagine guida e promo leggibili): bonus nuovi iscritti, guide depositi e prelievi, contatti, Chi siamo, termini del conto, gioco responsabile. Pagine Combo Builder, ReadyBet e Priority Club caricate in JavaScript: contenuto non letto, descrizioni ridotte al minimo.
 - **Decisioni di Alberto**: voto 4/5; struttura Sisal/MyLotteries; comparativa senza bonus e senza voti app affiancati; giudizio sui conti chiusi a chi abusa dei bonus girato in positivo, una volta, come esperienza di settore; voce 12 proposta da Claude su fatti T&C e confermata.
+- **Check del 02/12/2026**: Astra non usato (scelta di Alberto, "check interno no Astra"), sostituito da tre revisori locali, Claude come chi ha scritto: revisore-astra 6,5/10 (eurobet.it in 403 al suo WebFetch, T&C non riletti da lui), revisore-codex 6/10, revisore di bozze, SEO e GEO. Applicati: ripetizioni tagliate, "senza spese salvo il bollettino", voto app dichiarato sui rating dello store, titolo senza APP, box del settore senza chiusa a effetto e in seconda persona, H2 con Eurobet, frasi GEO nelle FAQ, tetto dei 100€ attribuito ai T&C, limiti e autoesclusione come obblighi di sistema. Non applicati: Coral 1999 (la pagina Chi siamo ufficiale dice 1998), emoji nel box voto (formato della serie), Combo Builder (esiste la pagina ufficiale e l'ha usato Alberto), Classici 4,7 (4,65 arrotondato).
+- **SEO proposti**: meta title "Recensione Eurobet 2026: prova del conto, bonus e prelievi"; meta description "Recensione Eurobet 2026: prova diretta del conto con concessione ADM, WelCOMBOnus, prelievo PayPal in qualche ora, assistenza e voto finale 4 su 5."
 - **Da rimisurare il giorno dell'invio**: rating App Store, bonus.
