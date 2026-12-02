@@ -1,14 +1,14 @@
 # Google prepara l'elenco degli operatori autorizzati: copre gli annunci a pagamento, non i social
 
-Google e i regolatori europei lavorano a un elenco degli operatori autorizzati, per escludere gli altri dagli annunci a pagamento nelle ricerche di gioco. L'obiettivo è l'estate 2027, e il presidente dell'autorità olandese non garantisce i tempi. ADM fa parte del forum dei regolatori europei che segue il piano, ma nessuna fonte dice se l'Italia sarà nell'elenco.
+Google e i regolatori europei preparano un elenco degli operatori autorizzati: chi non c'è resta fuori dagli annunci a pagamento nelle ricerche di gioco. L'obiettivo è l'estate 2027, ma il presidente dell'autorità olandese i tempi non li garantisce. ADM fa parte del forum dei regolatori che segue il piano. Se l'Italia entrerà nell'elenco, nessuna fonte lo dice.
 
-Novità per gli affiliati: l'operatore autorizzato dichiara con chi lavora, il regolatore controlla se quei partner mandano traffico solo a operatori autorizzati. Chi promuove i non autorizzati uscirebbe dall'elenco dei partner approvati. La ricerca organica, per ora, resta fuori.
+Novità per gli affiliati: l'operatore dichiara con chi lavora, il regolatore controlla dove mandano il traffico. Chi promuove i non autorizzati uscirebbe dall'elenco dei partner approvati. La ricerca organica, per ora, resta fuori.
 
-In Italia l'elenco tocca poco. Il decreto Dignità (d.l. 87/2018, articolo 9) vieta qualsiasi forma di pubblicità del gioco, anche indiretta, su qualunque mezzo, social media compresi, salvo poche eccezioni. Gli annunci a pagamento di un operatore sono già fuori. Il cliente incontra l'offerta altrove: su Instagram, Telegram e TikTok ogni giorno compaiono siti non autorizzati e influencer, o presunti tali, che li presentano come se fossero autorizzati. Per ora l'elenco non li raggiunge.
+In Italia l'elenco tocca poco. Il decreto Dignità (d.l. 87/2018, articolo 9) vieta qualsiasi forma di pubblicità del gioco, anche indiretta, su qualunque mezzo, social media compresi, salvo poche eccezioni. Un annuncio a pagamento di un operatore qui è già fuori legge.
 
-È un buon passo dove gli annunci a pagamento esistono. Nel mercato italiano il canale da presidiare è un altro.
+L'offerta non autorizzata il cliente la incontra altrove. Su Instagram, Telegram e TikTok ogni giorno compaiono siti non autorizzati e influencer, o presunti tali, che li presentano come se fossero autorizzati. Il decreto li vieta già, eppure sono lì. L'elenco di Google, per ora, non li raggiunge.
 
-Su Instagram, Telegram e TikTok, chi controlla chi promuove cosa? Salva il post e giralo a chi gestisce i partner.
+Se lavori con affiliati e partner, sai cosa promuovono sui loro profili? Salva il post e giralo a chi li controlla.
 
 <!-- NOTE DI PRODUZIONE (togliere prima di pubblicare)
 Testata: Bottadiculo, post mercoledì 02/12/2026. Famiglia: grandi marchi che si muovono (Google). Categoria: marketing-affiliazione. Territorio: social/rete.
